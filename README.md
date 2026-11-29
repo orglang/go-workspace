@@ -24,4 +24,4 @@ git clone https://github.com/orglang/go-engine.git engine
 
 ## Разработка
 
-Соглашения по именованию Go-файлов, организации пакетов, экспортируемости и структуре core/adapter описаны в [Coding Standards](docs/development/coding-standards.md).
+Соглашения по Go-коду и тестированию находятся в репозитории приложения: [Coding Standards](https://github.com/orglang/go-engine/blob/main/docs/coding-standards.md) и [Testing Standards](https://github.com/orglang/go-engine/blob/main/docs/testing-standards.md).
