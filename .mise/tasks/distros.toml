@@ -54,6 +54,7 @@ sources = [
   ".mise/conf.d/distros.toml",
 ]
 outputs = []
+cache = { enabled = true }
 run = [
   { task = ":distros:package" },
   { task = ":distros:smoke-test" },
