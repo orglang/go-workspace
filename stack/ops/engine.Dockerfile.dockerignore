@@ -6,6 +6,7 @@
 !*/pool
 !*/proc
 !*/prog
+!*/openapi
 !*/go.mod
 !*/go.sum
 !**/*.gen.go
