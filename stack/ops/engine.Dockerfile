@@ -2,6 +2,8 @@
 
 FROM golang:1.27-alpine AS builder
 
+ENV GOTOOLCHAIN=auto
+
 WORKDIR /orglang
 
 # Keep dependency metadata separate from source so source-only changes reuse this layer.
